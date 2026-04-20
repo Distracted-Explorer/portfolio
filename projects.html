@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Raj Singh</title>
+<meta name="description" content="Selected projects by Raj Singh — web apps, monitoring systems, and more." />
+<meta property="og:title" content="Projects — Raj Singh" />
+<meta property="og:description" content="Department Purchasing System, Power Consumption Monitor and more." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">DE</div>
+      <div class="logo-text-wrap">
+        <div class="logo-text">DISTRACTED <span class="text-gradient">EXPLORER</span></div>
+        <div class="logo-sub">DEV_PORTFOLIO_v1.0</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="index.html">HOME</a>
+      <a href="about.html" data-nav="about.html">ABOUT</a>
+      <a href="skills.html" data-nav="skills.html">SKILLS</a>
+      <a href="projects.html" data-nav="projects.html">PROJECTS</a>
+      <a href="contact.html" data-nav="contact.html">CONTACT</a>
+    </nav>
+    <a href="mailto:rajsingh.nitt@gmail.com" class="btn btn-primary">
+      <span class="dot pulse"></span> START_COMMS
+    </a>
+    <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html" data-nav="index.html">HOME</a>
+    <a href="about.html" data-nav="about.html">ABOUT</a>
+    <a href="skills.html" data-nav="skills.html">SKILLS</a>
+    <a href="projects.html" data-nav="projects.html">PROJECTS</a>
+    <a href="contact.html" data-nav="contact.html">CONTACT</a>
+  </div>
+</header>
+
+<main>
+  <section class="container-md">
+    <div class="page-head">
+      <div class="section-label">// DEPLOYED_SYSTEMS</div>
+      <h1>Selected <span class="text-gradient">Projects</span></h1>
+      <p style="color: var(--muted); max-width: 36rem; margin-top: 1rem;">
+        A glimpse into the systems I've designed and built — from web platforms to OS-level tools.
+      </p>
+    </div>
+
+    <div class="projects-list">
+      <article class="project">
+        <div class="project-grid">
+          <div>
+            <div class="project-num-label">PROJECT / 01</div>
+            <div class="project-date">Oct 2025</div>
+            <div class="project-num-big text-gradient">01</div>
+          </div>
+          <div>
+            <h2>Process Power Consumption Monitor</h2>
+            <div class="short">&gt; OS-level monitoring with anomaly detection</div>
+            <p class="desc">A system-level monitoring solution that tracks power consumption of individual running processes by analyzing CPU, memory, and system resource usage. The system estimates per-process energy consumption and applies anomaly detection to flag suspicious behavior — useful for detecting potential malware or unauthorized resource usage while improving energy efficiency.</p>
+            <div class="chips">
+              <span class="chip">Python</span><span class="chip">OS</span>
+              <span class="chip">Anomaly Detection</span><span class="chip">System Monitoring</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-grid">
+          <div>
+            <div class="project-num-label">PROJECT / 02</div>
+            <div class="project-date">Jun 2025</div>
+            <div class="project-num-big text-gradient">02</div>
+          </div>
+          <div>
+            <h2>Department Purchasing System</h2>
+            <div class="short">&gt; Web-based procurement & vendor bidding platform</div>
+            <p class="desc">A platform that streamlines university procurement by allowing departments to submit purchase requests through an approval and vendor bidding workflow managed by the admin office. Vendors place competitive bids and the best bid is selected. Features role-based access, request tracking, and real-time status updates.</p>
+            <div class="chips">
+              <span class="chip">React.js</span><span class="chip">Django</span>
+              <span class="chip">PostgreSQL</span><span class="chip">JWT</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="coming-more">
+      <div class="section-label">// MORE_INCOMING</div>
+      <h3 style="font-size: 1.5rem; margin-top: 0.5rem;">More builds in progress</h3>
+      <p style="color: var(--muted); margin-top: 0.5rem;">New experiments in deep learning and systems programming are currently being deployed.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="font-mono" style="font-size: 0.75rem; color: var(--muted);">
+      © <span id="year"></span> RAJ_SINGH // ALL_SYSTEMS_OPERATIONAL
+    </div>
+    <div class="footer-status">
+      <span class="dot pulse"></span>
+      <span style="color: var(--muted);">STATUS:</span>
+      <span class="text-gradient" style="font-weight: 700;">ONLINE</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>

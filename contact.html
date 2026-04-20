@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Raj Singh</title>
+<meta name="description" content="Get in touch with Raj Singh for opportunities, collaborations, or a conversation." />
+<meta property="og:title" content="Contact — Raj Singh" />
+<meta property="og:description" content="Reach out for opportunities and collaborations." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">DE</div>
+      <div class="logo-text-wrap">
+        <div class="logo-text">DISTRACTED <span class="text-gradient">EXPLORER</span></div>
+        <div class="logo-sub">DEV_PORTFOLIO_v1.0</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="index.html">HOME</a>
+      <a href="about.html" data-nav="about.html">ABOUT</a>
+      <a href="skills.html" data-nav="skills.html">SKILLS</a>
+      <a href="projects.html" data-nav="projects.html">PROJECTS</a>
+      <a href="contact.html" data-nav="contact.html">CONTACT</a>
+    </nav>
+    <a href="mailto:nit0101001@gmail.com" class="btn btn-primary">
+      <span class="dot pulse"></span> START_COMMS
+    </a>
+    <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html" data-nav="index.html">HOME</a>
+    <a href="about.html" data-nav="about.html">ABOUT</a>
+    <a href="skills.html" data-nav="skills.html">SKILLS</a>
+    <a href="projects.html" data-nav="projects.html">PROJECTS</a>
+    <a href="contact.html" data-nav="contact.html">CONTACT</a>
+  </div>
+</header>
+
+<main>
+  <section class="container-sm">
+    <div class="page-head">
+      <div class="section-label">// ESTABLISH_CONNECTION</div>
+      <h1>Let's <span class="text-gradient">Talk</span></h1>
+      <p style="color: var(--muted); max-width: 36rem; margin-top: 1rem; font-size: 1.125rem;">
+        Open to internships, collaborations, or just a good conversation about code, systems, and ideas.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="section-label" style="margin-bottom: 1.25rem;">// PRIMARY_CHANNEL</div>
+        <div class="contact-label">EMAIL</div>
+        <div class="contact-email">nit0101001@gmail.com</div>
+        <div class="contact-actions">
+          <a href="mailto:nit0101001@gmail.com" class="btn btn-primary">SEND_MESSAGE →</a>
+          <button class="btn btn-outline" data-copy-email="nit0101001@gmail.com">COPY_EMAIL</button>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="section-label" style="margin-bottom: 1.25rem;">// LOCATION_DATA</div>
+        <div class="detail">
+          <div class="label">LOCATION</div>
+          <div class="value">NIT Trichy, Tamil Nadu, IN</div>
+        </div>
+        <div class="detail">
+          <div class="label">DEPARTMENT</div>
+          <div class="value">Computer Applications</div>
+        </div>
+        <div class="detail">
+          <div class="label">STATUS</div>
+          <div class="value">
+            <span class="dot pulse" style="background: var(--primary);"></span>
+            Available for opportunities
+          </div>
+        </div>
+        <div class="detail">
+          <div class="label">RESPONSE</div>
+          <div class="value">Usually within 24 hours</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note">
+      <p>
+        <span class="arrow">&gt;</span> Whether it's a project idea, an opportunity, or just to say hi —
+        <span style="color: var(--fg);">my inbox is always open.</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="font-mono" style="font-size: 0.75rem; color: var(--muted);">
+      © <span id="year"></span> RAJ_SINGH // ALL_SYSTEMS_OPERATIONAL
+    </div>
+    <div class="footer-status">
+      <span class="dot pulse"></span>
+      <span style="color: var(--muted);">STATUS:</span>
+      <span class="text-gradient" style="font-weight: 700;">ONLINE</span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>
